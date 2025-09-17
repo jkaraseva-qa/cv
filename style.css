@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    color: #333;
+    background: #f9f9f9;
+    line-height: 1.6;
+}
+
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.site-header {
+    text-align: center;
+    padding: 40px 20px;
+    background: #0066cc;
+    color: #fff;
+}
+
+.avatar {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+main {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 50px;
+}
+
+
+section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #0066cc;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+
+.about p {
+    font-size: 1rem;
+}
+
+
+}
+.contacts:hover{
+  color: green;
+}
+
+.contacts li {
+    margin-bottom: 8px;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 20px 0;
+    background: #eee;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* Адаптив */
+@media (max-width: 600px) {
+    .site-header {
+        padding: 20px 10px;
+    }
+
+    .avatar {
+        width: 80px;
+        height: 80px;
+    }
+
+    .subtitle {
+        font-size: 1rem;
+    }
+}
